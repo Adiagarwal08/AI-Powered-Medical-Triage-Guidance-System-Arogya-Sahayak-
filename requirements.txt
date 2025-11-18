@@ -1,0 +1,48 @@
+# Core AI Frameworks
+crewai[google-genai]>=0.28.0  # Includes Google Gen AI native provider support
+crewai-tools>=0.1.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-google-genai>=2.0.0  # Required for Google Gemini support
+langchain-community>=0.0.20
+litellm>=1.0.0  # Required by CrewAI for LLM integration
+
+# Google ADK (Agent Development Kit) - official Google ADK package
+google-adk>=1.0.0  # Official Google Agent Development Kit
+
+# LangChain (still used by CrewAI and other components)
+langchain-core>=0.1.0
+
+# Vector Database & Embeddings
+faiss-cpu>=1.7.4
+chromadb>=0.4.22
+openai>=1.12.0
+
+# Data Processing
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+
+# A2A Protocol (Google Agent-to-Agent Protocol)
+# Note: A2A protocol implementation is custom-built using existing dependencies
+# No additional packages required - uses pydantic for models and JSON-RPC messaging
+
+# MCP (Model Context Protocol) for tool integration
+mcp>=1.16.0  # Required for MCP server and tool integration
+
+# API Integration
+requests>=2.31.0
+
+# Database (sqlite3 is built-in to Python)
+
+# Utilities
+markdown>=3.5.1
+pyyaml>=6.0.1
+tqdm>=4.66.0
+
+# Web App
+streamlit>=1.28.0
+
+# Development
+pytest>=7.4.0
+black>=23.12.0

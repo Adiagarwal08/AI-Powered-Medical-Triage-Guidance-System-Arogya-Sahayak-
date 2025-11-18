@@ -1,0 +1,12 @@
+# CrewAI Task Configurations
+# Contains task templates for all CrewAI agents
+# Note: Task descriptions are dynamically populated in Python code with RAG context and PubMed results
+
+triage_task:
+  expected_output: "A JSON object with triage_level, likely_condition, recommended_action, red_flags, confidence, and reasoning fields"
+  # Note: description and agent will be set dynamically in Python code
+
+planner_task:
+  expected_output: "A JSON object with condition, guidance, self_care_steps, follow_up, and emergency_note fields"
+  # Note: description and agent will be set dynamically in Python code
+
